@@ -1,0 +1,72 @@
+.applyer-wrapper {
+  display: inline-flex;
+  gap: 4px;
+  margin-left: 6px;
+  font-size: 11px;
+  position: relative;
+}
+
+.applyer-controls {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.applyer-controls button {
+  border: 1px solid #c3c7cf;
+  background: #ffffff;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.applyer-controls button:hover {
+  background: #f0f2f5;
+}
+
+.applyer-controls button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+
+.applyer-style-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 4px;
+  padding: 4px;
+  background: #ffffff;
+  border: 1px solid #c3c7cf;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.15);
+  display: flex;
+  gap: 4px;
+  z-index: 2147483647;
+}
+
+.applyer-style-menu button {
+  border: 1px solid #c3c7cf;
+  background: #f7f8fa;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.applyer-style-menu button.active,
+.applyer-style-menu button:hover {
+  background: #377dff;
+  border-color: #377dff;
+  color: #ffffff;
+}
+
+.applyer-filled {
+  outline: 2px solid rgba(55, 125, 255, 0.45);
+}
+
+.applyer-loading {
+  outline: 1px dashed rgba(55, 125, 255, 0.35);
+}
+
+.applyer-error {
+  outline: 2px solid rgba(214, 57, 57, 0.55);
+}

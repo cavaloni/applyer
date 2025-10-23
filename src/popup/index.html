@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Applyer</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section>
+        <h2>Resume</h2>
+        <textarea id="resumeText" placeholder="Paste your resume here"></textarea>
+        <div class="actions">
+          <button id="saveResume">Save</button>
+          <button id="clearResume">Clear</button>
+        </div>
+      </section>
+      <section id="previewSection" hidden>
+        <h2>Detected Details</h2>
+        <dl class="preview-grid">
+          <div><dt>Name</dt><dd id="previewName">—</dd></div>
+          <div><dt>Headline</dt><dd id="previewHeadline">—</dd></div>
+          <div><dt>Email</dt><dd id="previewEmail">—</dd></div>
+          <div><dt>Phone</dt><dd id="previewPhone">—</dd></div>
+          <div><dt>LinkedIn</dt><dd id="previewLinkedin">—</dd></div>
+        </dl>
+        <div class="preview-summary">
+          <h3>Summary</h3>
+          <p id="previewSummary">—</p>
+        </div>
+        <div class="preview-skills">
+          <h3>Key Skills</h3>
+          <p id="previewSkills">—</p>
+        </div>
+        <div class="preview-experiences">
+          <h3>Recent Experience</h3>
+          <ul id="previewExperienceList"></ul>
+        </div>
+      </section>
+      <section>
+        <h2>Settings</h2>
+        <label class="field">
+          Default Style
+          <select id="defaultStyle">
+            <option value="simple">Simple</option>
+            <option value="confident">Confident</option>
+            <option value="friendly">Friendly</option>
+            <option value="creative">Creative</option>
+            <option value="formal">Formal</option>
+          </select>
+        </label>
+        <div class="actions">
+          <button id="saveSettings">Save Settings</button>
+        </div>
+      </section>
+      <section>
+        <button id="fillAll">Fill This Page</button>
+        <button id="clearAll">Undo</button>
+      </section>
+      <p id="status"></p>
+    </main>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>

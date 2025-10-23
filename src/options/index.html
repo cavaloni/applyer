@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Applyer Options</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Applyer Settings</h1>
+      <section>
+        <h2>Résumé Data</h2>
+        <textarea id="resumeRaw" placeholder="Stored résumé"></textarea>
+        <div class="actions">
+          <button id="refresh">Refresh</button>
+          <button id="export">Export</button>
+          <button id="delete">Delete</button>
+        </div>
+      </section>
+      <section>
+        <h2>Structured Snapshot</h2>
+        <pre id="structuredOutput">No résumé stored.</pre>
+      </section>
+      <section>
+        <h2>Preferences</h2>
+        <label>
+          Default Writing Style
+          <select id="styleSelect">
+            <option value="simple">Simple</option>
+            <option value="confident">Confident</option>
+            <option value="friendly">Friendly</option>
+            <option value="creative">Creative</option>
+            <option value="formal">Formal</option>
+          </select>
+        </label>
+        <button id="savePrefs">Save Preferences</button>
+      </section>
+      <p id="status"></p>
+    </main>
+    <script type="module" src="index.js"></script>
+  </body>
+</html>
